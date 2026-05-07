@@ -1,16 +1,106 @@
-# krot_server_app
+# \# 🦡 К.Р.О.Т. Сервер
 
-A new Flutter project.
+# 
 
-## Getting Started
+# \[!\[Flutter](https://img.shields.io/badge/Flutter-3.x-blue.svg)](https://flutter.dev)
 
-This project is a starting point for a Flutter application.
+# \[!\[Dart](https://img.shields.io/badge/Dart-3.x-blue.svg)](https://dart.dev)
 
-A few resources to get you started if this is your first Flutter project:
+# \[!\[License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+# 
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# \## 📖 О проекте
+
+# 
+
+# \*\*К.Р.О.Т.\*\* — это безопасный и анонимный мессенджер.
+
+# Данный репозиторий содержит \*\*серверную часть\*\* приложения.
+
+# 
+
+# \### Расшифровка названия
+
+# 
+
+# | Буква | Значение |
+
+# |-------|----------|
+
+# | \*\*К\*\* | Кодированный |
+
+# | \*\*Р\*\* | Разговор |
+
+# | \*\*О\*\* | Онлайн |
+
+# | \*\*Т\*\* | Товарищей |
+
+# 
+
+# > \*"Когда Разговор Особо Тайный"\*
+
+# 
+
+# \---
+
+# 
+
+# \## 🚀 Возможности сервера
+
+# 
+
+# \- ✅ WebSocket сервер для реального времени
+
+# \- ✅ Регистрация и авторизация пользователей
+
+# \- ✅ Хранение сообщений и пользователей
+
+# \- ✅ Одновременная поддержка множества подключений
+
+# \- ✅ Чёрно-белый минималистичный интерфейс
+
+# \- ✅ Логирование всех событий
+
+# 
+
+# \---
+
+# 
+
+# \## 📋 Требования
+
+# 
+
+# | Компонент | Версия |
+
+# |-----------|--------|
+
+# | Flutter | 3.x или выше |
+
+# | Dart | 3.x или выше |
+
+# | Windows | 10/11 |
+
+# | Порт | 8081 (TCP) |
+
+# 
+
+# \---
+
+# 
+
+# \## 🛠 Установка и запуск
+
+# 
+
+# \### 1. Клонирование репозитория
+
+# 
+
+# ```bash
+
+# git clone https://github.com/mikhail-maxakov/server.git
+
+# cd serverl API reference.
+
